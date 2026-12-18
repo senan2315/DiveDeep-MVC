@@ -73,7 +73,6 @@ namespace DeepDive11.Persistence
             var product = await _context._products
                 .Include(p => p.BookingProducts)
                 .FirstOrDefaultAsync(p => p.ProductId == productId);
-
             if (product == null)
                 return;
 

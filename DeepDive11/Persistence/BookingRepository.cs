@@ -39,7 +39,7 @@ namespace DeepDive11.Persistence
             return await _context._bookings
                 .Include(b => b.BookingProducts)
                 .ThenInclude(bp => bp.Product)
-                .OrderByDescending(b => b.BookingId)
+                .OrderByDescending(b => b.BookingId)        
                 .ToListAsync();
         }
 
